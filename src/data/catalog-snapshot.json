@@ -1,0 +1,507 @@
+{
+  "generatedAt": "2026-08-07T23:02:34.953Z",
+  "promos": [
+    {
+      "id": "promo-teddy-combo",
+      "slug": "teddy-combo",
+      "category": "combo",
+      "featured": true,
+      "tag": "Комбо-набор",
+      "tagClass": "tag-accent",
+      "title": "Мишка + розы",
+      "body": "Розы и плюшевый мишка одним заказом — вручить можно сразу, докупать нечего.",
+      "price": "3 000 сом",
+      "was": null,
+      "image": "/images/promos/teddy-combo.jpg",
+      "video": "/videos/teddy-combo-v2.mp4",
+      "imageLabel": "Мишка и букет роз",
+      "details": [
+        "Мишка среднего размера и букет роз в фирменной упаковке",
+        "Цвет роз и мишки подбираем под ваш запрос",
+        "Собирается за 20–30 минут, можно забрать самим или отправить курьером"
+      ]
+    },
+    {
+      "id": "promo-51-roses",
+      "slug": "51-roses",
+      "category": "roses",
+      "featured": true,
+      "tag": "Монобукет",
+      "tagClass": "tag-outline",
+      "title": "51 роза",
+      "body": "Плотная посадка стебель к стеблю. Длину выбираете сами: 40 см для стола, 70 см — для эффекта.",
+      "price": "от 2 500 сом",
+      "was": null,
+      "image": "/images/promos/roses-51.jpg",
+      "video": "/videos/roses-51-v2.mp4",
+      "imageLabel": "Монобукет из 51 розы",
+      "details": [
+        "40 см — 2 500 сом, 70 см — 4 500 сом",
+        "Цвет на выбор: красный, розовый, белый, микс",
+        "Упаковка в фирменную бумагу с лентой входит в цену"
+      ]
+    },
+    {
+      "id": "promo-101-roses",
+      "slug": "101-roses",
+      "category": "roses",
+      "featured": true,
+      "tag": "Хит",
+      "tagClass": "tag-accent-2",
+      "title": "101 роза в авторской переноске",
+      "body": "101 роза в плотной укладке и фирменной сумке-переноске AZALIYA — взять за ручку и вручить, не перекладывая из рук в руки.",
+      "price": "от 3 800 сом",
+      "was": null,
+      "image": "/images/promos/ig-roses-101.jpg",
+      "video": "/videos/ig-roses-101.mp4",
+      "imageLabel": "101 роза в авторской переноске AZALIYA",
+      "details": [
+        "40 см — 3 800 сом, 70 см — 9 000 сом",
+        "Фирменная сумка-переноска входит в стоимость",
+        "Держит форму в руках и в машине — удобно везти на вручение"
+      ]
+    },
+    {
+      "id": "promo-201-basket",
+      "slug": "201-basket",
+      "category": "roses",
+      "featured": true,
+      "tag": "Премиум",
+      "tagClass": "tag-accent",
+      "title": "201 роза в роскошной корзине",
+      "body": "Крупная посадка из 201 розы в плетёной корзине. Такое дарят раз в жизни — и помнят всегда.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-basket-201.jpg",
+      "video": "/videos/ig-basket-201.mp4",
+      "imageLabel": "201 роза в роскошной корзине",
+      "details": [
+        "Плетёная корзина с флористической губкой — стоит без вазы",
+        "Собираем под заказ, лучше предупредить заранее",
+        "Доставляем аккуратно, корзину ставим на место сами"
+      ]
+    },
+    {
+      "id": "promo-501-roses",
+      "slug": "501-roses",
+      "category": "roses",
+      "featured": true,
+      "tag": "Флагман",
+      "tagClass": "tag-accent",
+      "title": "501 роза в корзине",
+      "body": "Любовь, упакованная в 501 розу — самая крупная посадка в нашей линейке, в плетёной корзине с лентой.",
+      "price": "18 000 сом",
+      "was": null,
+      "image": "/images/promos/roses-501.jpg",
+      "video": "/videos/roses-501-v2.mp4",
+      "imageLabel": "501 роза в корзине",
+      "details": [
+        "Самая крупная композиция в нашей линейке",
+        "Собираем под заказ — предупредите заранее, чтобы придержать объём",
+        "Доставка такой корзины по Бишкеку — бесплатно"
+      ]
+    },
+    {
+      "id": "promo-peonies",
+      "slug": "peonies",
+      "category": "peonies",
+      "featured": true,
+      "tag": "Наша специализация",
+      "tagClass": "tag-accent",
+      "title": "Пионы",
+      "body": "Пионы — то, за чем к нам приходят отдельно. Собираем монобукетом в мягкой упаковке, пока идёт сезон.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-peonies.jpg",
+      "video": "/videos/ig-peonies.mp4",
+      "imageLabel": "Букет розовых пионов",
+      "details": [
+        "Сезонный цветок — наличие и цена меняются по поставке",
+        "Монобукет или в паре с розами и зеленью",
+        "Позвоните заранее — пионы разбирают быстрее всего"
+      ]
+    },
+    {
+      "id": "promo-hatbox",
+      "slug": "hatbox",
+      "category": "style",
+      "featured": false,
+      "tag": "Фирменная коробка",
+      "tagClass": "tag-outline",
+      "title": "Цветы в шляпной коробке",
+      "body": "Композиция в фирменной шляпной коробке AZALIYA — держит форму и воду, ваза не нужна.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-hatbox.jpg",
+      "video": "/videos/ig-hatbox.mp4",
+      "imageLabel": "Кустовые розы в фирменной шляпной коробке AZALIYA",
+      "details": [
+        "Флористическая губка внутри — ваза не нужна",
+        "Коробка с фирменным логотипом входит в стоимость",
+        "Удобно везти и вручать — ничего не рассыпается"
+      ]
+    },
+    {
+      "id": "promo-peonies-white",
+      "slug": "peonies-white",
+      "category": "peonies",
+      "featured": false,
+      "tag": "Пастель",
+      "tagClass": "tag-accent-2",
+      "title": "Белые пионы",
+      "body": "Крупные белые пионы в пудровой упаковке — самый мягкий вариант, когда яркое не подходит.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-peonies-white.jpg",
+      "video": "/videos/ig-peonies-white.mp4",
+      "imageLabel": "Букет белых пионов",
+      "details": [
+        "Сезонный цветок, наличие уточняйте у флориста",
+        "Хорошо смотрится на свадьбе и на выписке",
+        "Можно добавить ленту и открытку"
+      ]
+    },
+    {
+      "id": "promo-lilac",
+      "slug": "lilac",
+      "category": "seasonal",
+      "featured": false,
+      "tag": "Только весной",
+      "tagClass": "tag-accent-2",
+      "title": "Сирень",
+      "body": "Охапка сирени с лентой — цветок, который пахнет сильнее, чем выглядит, и живёт всего пару недель в году.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-lilac.jpg",
+      "video": "/videos/ig-lilac.mp4",
+      "imageLabel": "Букет сирени",
+      "details": [
+        "Сезон очень короткий — только весной",
+        "Сильный аромат, хорошо стоит в высокой вазе",
+        "Подрезайте стебли наискось и меняйте воду каждый день"
+      ]
+    },
+    {
+      "id": "promo-alstromeria",
+      "slug": "alstromeria",
+      "category": "seasonal",
+      "featured": false,
+      "tag": "Долго стоит",
+      "tagClass": "tag-outline",
+      "title": "Альстромерии",
+      "body": "Пышный разноцветный букет: на каждом стебле несколько соцветий, поэтому объём получается большим при спокойной цене.",
+      "price": "2 500 сом",
+      "was": null,
+      "image": "/images/promos/ig-alstromeria.jpg",
+      "video": "/videos/ig-alstromeria.mp4",
+      "imageLabel": "Букет альстромерий",
+      "details": [
+        "Стоит в вазе дольше большинства срезанных цветов",
+        "Яркий микс или один цвет — на выбор",
+        "Хороший вариант «просто так», без повода"
+      ]
+    },
+    {
+      "id": "promo-hydrangea",
+      "slug": "hydrangea",
+      "category": "seasonal",
+      "featured": false,
+      "tag": "Объём",
+      "tagClass": "tag-accent",
+      "title": "Гортензия",
+      "body": "Одна шапка гортензии заменяет половину букета — берут, когда нужен объём и мягкий цвет.",
+      "price": "от 2 300 сом",
+      "was": null,
+      "image": "/images/promos/ig-hydrangea.jpg",
+      "video": "/videos/ig-hydrangea.mp4",
+      "imageLabel": "Букет с гортензией",
+      "details": [
+        "Голубая, розовая и белая — по наличию",
+        "Часто собираем в паре с розами и хризантемой",
+        "Любит воду: подливайте, и шапка не поникнет"
+      ]
+    },
+    {
+      "id": "promo-chrysanthemum",
+      "slug": "chrysanthemum",
+      "category": "seasonal",
+      "featured": false,
+      "tag": "Бюджетно",
+      "tagClass": "tag-outline",
+      "title": "Хризантемы",
+      "body": "Самый выносливый букет в ассортименте: стоит дольше роз и обходится дешевле.",
+      "price": "от 1 500 сом",
+      "was": null,
+      "image": "/images/promos/ig-chrysanth.jpg",
+      "video": "/videos/ig-chrysanth.mp4",
+      "imageLabel": "Букет хризантем",
+      "details": [
+        "15 штук — 1 500 сом, 25 штук — 2 500 сом",
+        "Стоит в вазе до двух недель",
+        "Белая, розовая, жёлтая — и микс"
+      ]
+    },
+    {
+      "id": "promo-spray-roses",
+      "slug": "spray-roses",
+      "category": "roses",
+      "featured": false,
+      "tag": "Кустовые",
+      "tagClass": "tag-accent-2",
+      "title": "Кустовые розы",
+      "body": "На каждом стебле несколько бутонов сразу — букет выглядит гуще обычного при том же количестве стеблей.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-spray-pink.jpg",
+      "video": "/videos/ig-spray-pink.mp4",
+      "imageLabel": "Букет кустовых роз",
+      "details": [
+        "Несколько бутонов на стебле — больше объёма",
+        "Розовые, белые и красные — по наличию",
+        "Хорошо ложатся в шляпную коробку"
+      ]
+    },
+    {
+      "id": "promo-white-roses",
+      "slug": "white-roses",
+      "category": "roses",
+      "featured": false,
+      "tag": "Классика",
+      "tagClass": "tag-outline",
+      "title": "Белые розы",
+      "body": "Универсальный вариант под любой повод — от свадьбы до извинений. Не ошибётесь с цветом.",
+      "price": "от 2 500 сом",
+      "was": null,
+      "image": "/images/promos/ig-spray-white.jpg",
+      "video": "/videos/ig-spray-white.mp4",
+      "imageLabel": "Букет белых роз",
+      "details": [
+        "Подходит и на радостный повод, и на строгий",
+        "Любое количество — от 25 стеблей",
+        "Две длины: 40 и 70 см"
+      ]
+    },
+    {
+      "id": "promo-sunflowers",
+      "slug": "sunflowers",
+      "category": "seasonal",
+      "featured": false,
+      "tag": "Ярко",
+      "tagClass": "tag-accent",
+      "title": "Подсолнухи",
+      "body": "Букет, который поднимает настроение без слов. Собираем с хризантемой и зеленью, чтобы держал форму.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-sunflowers.jpg",
+      "video": "/videos/ig-sunflowers.mp4",
+      "imageLabel": "Букет с подсолнухами",
+      "details": [
+        "Сезонный цветок — уточняйте наличие",
+        "Собираем с хризантемой и зеленью",
+        "Крупный, заметный букет — хорошо для мужчин тоже"
+      ]
+    },
+    {
+      "id": "promo-author-bouquet",
+      "slug": "author-bouquet",
+      "category": "style",
+      "featured": false,
+      "tag": "Авторский",
+      "tagClass": "tag-accent-2",
+      "title": "Авторский сборный букет",
+      "body": "Флорист собирает под ваш бюджет из того, что свежее всего сегодня — форма, палитра и сочетание каждый раз новые.",
+      "price": "от 1 500 сом",
+      "was": null,
+      "image": "/images/promos/ig-mixed.jpg",
+      "video": "/videos/ig-mixed.mp4",
+      "imageLabel": "Авторский сборный букет",
+      "details": [
+        "Называете бюджет и настроение — остальное на флористе",
+        "Никогда не повторяется: собираем из свежей поставки дня",
+        "Можно попросить фото букета до отправки курьеру"
+      ]
+    },
+    {
+      "id": "promo-vase-arrangement",
+      "slug": "vase-arrangement",
+      "category": "style",
+      "featured": false,
+      "tag": "В корзине",
+      "tagClass": "tag-outline",
+      "title": "Композиция в корзине",
+      "body": "Готовая композиция вместе с корзиной — получателю не нужно ничего искать и переставлять.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-chrysanth-basket.jpg",
+      "video": null,
+      "imageLabel": "Композиция из хризантем в корзине",
+      "details": [
+        "Корзина и флористическая губка входят в стоимость",
+        "Удобно для офиса, кафе и подарка на новоселье",
+        "Состав подбираем под интерьер, если пришлёте фото"
+      ]
+    },
+    {
+      "id": "promo-panda-combo",
+      "slug": "panda-combo",
+      "category": "combo",
+      "featured": false,
+      "tag": "Большая игрушка",
+      "tagClass": "tag-accent",
+      "title": "Панда + цветы",
+      "body": "Крупная плюшевая панда в человеческий рост вместе с букетом — когда нужен подарок, который видно с порога.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-panda-combo.jpg",
+      "video": "/videos/ig-panda-combo.mp4",
+      "imageLabel": "Большая плюшевая панда и букет",
+      "details": [
+        "Игрушка крупная — привозим на машине, не курьером на руках",
+        "Букет подбираем под размер игрушки",
+        "Наличие панды уточняйте заранее"
+      ]
+    },
+    {
+      "id": "promo-balloons-combo",
+      "slug": "balloons-combo",
+      "category": "combo",
+      "featured": false,
+      "tag": "С шарами",
+      "tagClass": "tag-accent-2",
+      "title": "Букет + шары",
+      "body": "Цветы и связка шаров одним заказом — шары делаем вместе с партнёрами @azaliya2.balloons, вам достаточно написать нам.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": null,
+      "video": null,
+      "imageLabel": "Букет и связка шаров",
+      "details": [
+        "Шары под цвет букета или под тему праздника",
+        "Один заказ и одна доставка вместо двух",
+        "На большие фотозоны нужен день на подготовку"
+      ]
+    },
+    {
+      "id": "promo-sweets-combo",
+      "slug": "sweets-combo",
+      "category": "combo",
+      "featured": false,
+      "tag": "Подарок",
+      "tagClass": "tag-outline",
+      "title": "Букет + сладости",
+      "body": "Букет и коробка конфет или сладкий набор — стандартный «полный» подарок, когда одних цветов мало.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": null,
+      "video": null,
+      "imageLabel": "Букет и коробка конфет",
+      "details": [
+        "Набор сладостей подбираем под бюджет",
+        "Можно добавить открытку с вашим текстом",
+        "Собираем и отправляем одним заказом"
+      ]
+    },
+    {
+      "id": "promo-birthday",
+      "slug": "birthday",
+      "category": "occasion",
+      "featured": false,
+      "tag": "День рождения",
+      "tagClass": "tag-outline",
+      "title": "Букет на день рождения",
+      "body": "Яркий букет с открыткой — если не знаете, что любит получатель, флорист подскажет беспроигрышный вариант.",
+      "price": "от 1 500 сом",
+      "was": null,
+      "image": "/images/promos/ig-roses-pink.jpg",
+      "video": null,
+      "imageLabel": "Праздничный букет на день рождения",
+      "details": [
+        "Открытка с вашим текстом — бесплатно",
+        "Можно добавить шары или сладости",
+        "Доставим ко времени: к началу застолья или прямо на работу"
+      ]
+    },
+    {
+      "id": "promo-anniversary",
+      "slug": "anniversary",
+      "category": "occasion",
+      "featured": false,
+      "tag": "Годовщина",
+      "tagClass": "tag-accent",
+      "title": "Красные розы на годовщину",
+      "body": "Классика, которая не обсуждается. Количество роз по числу лет — частый запрос, делаем.",
+      "price": "от 4 500 сом",
+      "was": null,
+      "image": "/images/promos/ig-roses-red-photo.jpg",
+      "video": "/videos/ig-roses-red.mp4",
+      "imageLabel": "Букет красных роз",
+      "details": [
+        "Количество роз по числу лет — делаем",
+        "Можем спрятать в букет коробочку или записку",
+        "Доставим ночью, если нужен сюрприз к утру"
+      ]
+    },
+    {
+      "id": "promo-graduation",
+      "slug": "graduation",
+      "category": "occasion",
+      "featured": false,
+      "tag": "Выпускной",
+      "tagClass": "tag-accent-2",
+      "title": "Букет на выпускной",
+      "body": "Заметный букет, который хорошо смотрится на фото и не рассыпается за длинный день. В сезон открываем предзаказ.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-graduation.jpg",
+      "video": "/videos/ig-graduation.mp4",
+      "imageLabel": "Букеты на выпускной",
+      "details": [
+        "В мае открываем предзаказ — в сам день выбор уже меньше",
+        "Соберём партию одинаковых букетов на весь класс",
+        "Держит форму на жаре и в толпе"
+      ]
+    },
+    {
+      "id": "promo-newborn",
+      "slug": "newborn",
+      "category": "occasion",
+      "featured": false,
+      "tag": "Выписка",
+      "tagClass": "tag-accent-2",
+      "title": "Букет на выписку",
+      "body": "Нежная светлая палитра и лёгкая упаковка — букет, который удобно держать в одной руке рядом с конвертом.",
+      "price": "Цена по запросу",
+      "was": null,
+      "image": "/images/promos/ig-peonies-white.jpg",
+      "video": null,
+      "imageLabel": "Пастельный букет на выписку из роддома",
+      "details": [
+        "Пастельная палитра, без резкого запаха",
+        "Лёгкий вес и удобная упаковка",
+        "Подвезём к роддому ко времени выписки"
+      ]
+    }
+  ],
+  "rosePrices": [
+    {
+      "count": "25 роз",
+      "p40": null,
+      "p70": "3 000 сом"
+    },
+    {
+      "count": "35 роз",
+      "p40": null,
+      "p70": "3 500 сом"
+    },
+    {
+      "count": "51 роза",
+      "p40": "2 500 сом",
+      "p70": "4 500 сом"
+    },
+    {
+      "count": "101 роза",
+      "p40": "3 800 сом",
+      "p70": "9 000 сом"
+    }
+  ]
+}

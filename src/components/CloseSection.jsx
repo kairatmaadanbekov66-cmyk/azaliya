@@ -1,30 +1,44 @@
-import OrderForm from './OrderForm';
+'use client';
+
 import Reveal from './Reveal';
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from '../data/content';
+import { MAIN_BRANCH, PHONE_DISPLAY, PHONE_HREF, buildWhatsAppOrderHref } from '../data/content';
+import { logLead } from '../lib/logLead';
 
 export default function CloseSection({ presetProduct }) {
+  const whatsappHref = buildWhatsAppOrderHref(presetProduct);
+
   return (
     <div className="wrap">
       <section className="close" id="order">
         <Reveal className="close-panel">
-          <h3>Закажите букет прямо сейчас</h3>
+          <span className="kicker">Финальный шаг</span>
+          <h3>Осталось написать нам — букет уже придумываем</h3>
           <p className="sub">
-            Два филиала, круглосуточная сборка и доставка по Бишкеку. Оставьте
-            заявку — мы свяжемся с вами в течение нескольких минут.
+            Магазин на {MAIN_BRANCH.titleIn} и доставка по Бишкеку в любое время
+            суток. Напишите в WhatsApp или позвоните — ответим за несколько минут.
           </p>
-          <div className="order-layout">
-            <OrderForm presetProduct={presetProduct} />
-            <div className="order-alt">
-              <span className="kicker">Или напрямую</span>
-              <div className="close-actions">
-                <a href={PHONE_HREF} className="btn btn-primary">
-                  Позвонить: {PHONE_DISPLAY}
-                </a>
-                <a href={WHATSAPP_HREF} className="btn btn-ghost" target="_blank" rel="noopener noreferrer">
-                  Написать в WhatsApp
-                </a>
-              </div>
-            </div>
+          {presetProduct && (
+            <p className="close-selected">
+              Вы выбрали: <b>{presetProduct}</b>
+            </p>
+          )}
+          <div className="close-actions">
+            <a
+              href={PHONE_HREF}
+              className="btn btn-primary"
+              onClick={() => logLead({ channel: 'call', product: presetProduct })}
+            >
+              Позвонить: {PHONE_DISPLAY}
+            </a>
+            <a
+              href={whatsappHref}
+              className="btn btn-ghost"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => logLead({ channel: 'whatsapp', product: presetProduct })}
+            >
+              Написать в WhatsApp
+            </a>
           </div>
         </Reveal>
       </section>

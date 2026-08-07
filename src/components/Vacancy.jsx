@@ -1,7 +1,6 @@
 import { Check } from 'lucide-react';
-import ImagePlaceholder from './ImagePlaceholder';
 import Reveal from './Reveal';
-import { VACANCY_REQUIREMENTS, PHONE_HREF, WHATSAPP_HREF } from '../data/content';
+import { VACANCY_REQUIREMENTS, VACANCY_PHONE_HREF, WHATSAPP_HREF } from '../data/content';
 
 export default function Vacancy() {
   return (
@@ -10,12 +9,12 @@ export default function Vacancy() {
         <div className="vacancy-card">
           <Reveal className="vacancy-copy">
             <span className="kicker">Присоединяйтесь к команде</span>
-            <h2 className="section-title">Ищем опытных флористов</h2>
+            <h2 className="section-title">Нужны руки, которые чувствуют цветок</h2>
             <p className="note">
-              Оба филиала набирают флористов с хорошим опытом работы:
-              свободная сборка букетов и композиций, вкус к форме и цвету,
-              скорость на потоке заказов. Стабильный график, живой поток
-              клиентов, обучение новым техникам.
+              Ищем флористов с уверенным опытом: свободная сборка букетов и
+              композиций, чувство формы и цвета, скорость в потоке заказов.
+              В ответ — стабильный график, живой поток клиентов и возможность
+              расти в новых техниках.
             </p>
             <ul className="vacancy-list">
               {VACANCY_REQUIREMENTS.map((item) => (
@@ -26,17 +25,11 @@ export default function Vacancy() {
               ))}
             </ul>
             <div className="vacancy-actions">
-              <a href={PHONE_HREF} className="btn btn-primary">Откликнуться по телефону</a>
+              <a href={VACANCY_PHONE_HREF} className="btn btn-primary">Позвонить и откликнуться</a>
               <a href={WHATSAPP_HREF} className="btn btn-ghost" target="_blank" rel="noopener noreferrer">
                 Написать в WhatsApp
               </a>
             </div>
-          </Reveal>
-          <Reveal as="figure" className="vacancy-photo" delay={100}>
-            <ImagePlaceholder
-              label="Флорист за работой"
-              style={{ aspectRatio: '1093 / 1600' }}
-            />
           </Reveal>
         </div>
       </section>
