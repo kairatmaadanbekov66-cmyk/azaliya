@@ -9,6 +9,8 @@ export const PHONE_HREF = 'tel:+996704176017';
 export const WHATSAPP_HREF = 'https://wa.me/996704176017';
 export const INSTAGRAM_HREF = 'https://instagram.com/azaliya_flowers_two';
 export const INSTAGRAM_HANDLE = '@azaliya_flowers_two';
+// Карточка магазина в 2ГИС — оттуда же взяты координаты и район.
+export const MAP_HREF = 'https://go.2gis.com/ca18M';
 export const BALLOONS_HANDLE = '@azaliya2.balloons';
 
 export const SITE_URL = 'https://azaliya-react.vercel.app';
@@ -491,7 +493,11 @@ export const BRANCHES = [
     // Предложный падеж — для фраз вида «на Московской, 163». Без него в тексте
     // получается «на Московская, 163».
     titleIn: 'Московской, 163',
-    address: 'Свердловский район, Бишкек',
+    address: 'Первомайский район, Бишкек',
+    // Координаты из карточки 2ГИС (см. MAP_HREF), не выдуманные.
+    lat: 42.870175,
+    lng: 74.588828,
+    district: 'Первомайский район',
     hours: 'Круглосуточно, без выходных и праздников',
   },
 ];
@@ -631,7 +637,7 @@ export const FAQ_ITEMS = [
   },
   {
     question: 'Есть ли самовывоз?',
-    answer: 'Да, забрать заказ можно в магазине на Московской, 163 в Свердловском районе — в любое время суток. Скажите примерное время, чтобы букет был собран к вашему приходу.',
+    answer: 'Да, забрать заказ можно в магазине на Московской, 163 в Первомайском районе — в любое время суток. Скажите примерное время, чтобы букет был собран к вашему приходу.',
   },
   {
     question: 'Сколько простоят цветы?',

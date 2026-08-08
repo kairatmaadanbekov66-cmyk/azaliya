@@ -7,6 +7,7 @@ import {
   BRAND_FULL,
   INSTAGRAM_HREF,
   MAIN_BRANCH,
+  MAP_HREF,
   PHONE_HREF,
   SITE_URL,
 } from '../data/content';
@@ -25,12 +26,20 @@ const jsonLd = {
   priceRange: '1500–18000 KGS',
   currenciesAccepted: 'KGS',
   paymentAccepted: 'Наличные, банковский перевод, карта',
-  sameAs: [INSTAGRAM_HREF],
+  sameAs: [INSTAGRAM_HREF, MAP_HREF],
+  hasMap: MAP_HREF,
+  // Координаты из карточки магазина в 2ГИС. Нужны для локального поиска и карт;
+  // выдумывать их нельзя — неверная точка отправит клиента не туда.
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: MAIN_BRANCH.lat,
+    longitude: MAIN_BRANCH.lng,
+  },
   address: {
     '@type': 'PostalAddress',
     streetAddress: MAIN_BRANCH.title,
     addressLocality: 'Бишкек',
-    addressRegion: 'Свердловский район',
+    addressRegion: MAIN_BRANCH.district,
     addressCountry: 'KG',
   },
   areaServed: { '@type': 'City', name: 'Бишкек' },

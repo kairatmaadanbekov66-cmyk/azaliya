@@ -4,6 +4,7 @@ import {
   INSTAGRAM_HANDLE,
   INSTAGRAM_HREF,
   MAIN_BRANCH,
+  MAP_HREF,
   PHONE_DISPLAY,
   PHONE_HREF,
   WHATSAPP_HREF,
@@ -38,6 +39,12 @@ export default function Contacts() {
             <p className="row-icon">
               <Clock4 aria-hidden="true" />
               <span className="card-body">{MAIN_BRANCH.hours}</span>
+            </p>
+            <p className="row-icon">
+              <MapPin aria-hidden="true" style={{ visibility: 'hidden' }} />
+              <a className="inline-link" href={MAP_HREF} target="_blank" rel="noopener noreferrer">
+                Посмотреть на карте 2ГИС →
+              </a>
             </p>
             <p className="card-body branch-card-note">
               Здесь же можно забрать заказ самовывозом в любое время суток —

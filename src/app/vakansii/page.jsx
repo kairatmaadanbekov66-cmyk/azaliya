@@ -60,7 +60,7 @@ const jsonLd = {
       '@type': 'PostalAddress',
       streetAddress: MAIN_BRANCH.title,
       addressLocality: 'Бишкек',
-      addressRegion: 'Свердловский район',
+      addressRegion: 'Первомайский район',
       addressCountry: 'KG',
     },
   },
