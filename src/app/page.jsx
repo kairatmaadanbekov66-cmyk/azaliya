@@ -5,7 +5,7 @@ import HomeClient from '../components/HomeClient';
 import HowToOrder from '../components/HowToOrder';
 import DeliveryInfo from '../components/DeliveryInfo';
 import Contacts from '../components/Contacts';
-import Quote from '../components/Quote';
+import Reviews from '../components/Reviews';
 import Vacancy from '../components/Vacancy';
 import Faq from '../components/Faq';
 import IntroOverlay from '../components/IntroOverlay';
@@ -31,7 +31,7 @@ export default async function HomePage() {
             <HowToOrder />
             <DeliveryInfo />
             <Contacts />
-          <Quote />
+          <Reviews />
             <Vacancy />
             <Faq />
           </HomeClient>

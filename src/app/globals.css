@@ -1137,3 +1137,60 @@ body { text-wrap: pretty; }
   opacity: 0; transition: opacity 0.5s ease;
 }
 .poster-video.is-ready { opacity: 1; }
+
+/* ==========================================================================
+   Отзывы из 2ГИС. Занимают место прежней одиночной цитаты и наследуют её
+   тёмную полосу — она единственная на странице и держит всю глубину макета.
+   ========================================================================== */
+.reviews { position: relative; padding: calc(3 * var(--leading)) 0; color: #fff; }
+.reviews::before {
+  content: ""; position: absolute; z-index: -1;
+  left: 50%; margin-left: -50vw; width: 100vw; top: 0; bottom: 0;
+  background:
+    radial-gradient(120% 100% at 15% 0%, color-mix(in srgb, var(--color-accent-700) 70%, transparent) 0%, transparent 60%),
+    var(--color-accent-900);
+}
+.reviews .kicker { color: rgba(255, 255, 255, 0.62); }
+.reviews-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: var(--leading); flex-wrap: wrap;
+}
+.reviews-title {
+  font-family: var(--font-heading); font-weight: 700; margin: 0;
+  font-size: clamp(24px, 3.2vw, 40px); line-height: 1.12; letter-spacing: -0.015em; color: #fff;
+}
+.reviews-rating { display: flex; flex-direction: column; gap: 4px; }
+.reviews-stars { display: inline-flex; gap: 3px; color: #f0c674; }
+.reviews-stars svg { width: 17px; height: 17px; fill: currentColor; }
+.reviews-score { font-size: 13.5px; color: rgba(255, 255, 255, 0.72); }
+.reviews-score a, .reviews-note a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+.reviews-grid {
+  /* Ровно три колонки: при auto-fit пятый отзыв повисал один в ряду. */
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4); margin-top: calc(1.5 * var(--leading));
+}
+@media (max-width: 900px) { .reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .reviews-grid { grid-template-columns: 1fr; } }
+.review-card {
+  display: flex; flex-direction: column; gap: var(--space-3); margin: 0;
+  padding: var(--space-6) var(--space-4);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.review-card blockquote {
+  margin: 0; flex: 1; font-size: 15px; line-height: 1.55; color: rgba(255, 255, 255, 0.92);
+}
+.review-card figcaption {
+  font-size: 12.5px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+.reviews-note {
+  margin: calc(1.2 * var(--leading)) 0 0; font-size: 13px;
+  color: rgba(255, 255, 255, 0.55);
+}
+@media (max-width: 720px) {
+  .reviews { padding: calc(2 * var(--leading)) 0; }
+  .reviews-head { flex-direction: column; align-items: flex-start; gap: var(--half); }
+}
