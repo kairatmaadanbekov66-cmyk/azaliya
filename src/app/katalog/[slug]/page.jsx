@@ -131,8 +131,8 @@ export default async function ProductPage({ params }) {
             <ProductActions title={promo.title} />
 
             <p className="card-body" style={{ marginTop: 'var(--half)' }}>
-              Доставим по Бишкеку в любое время суток — обычно 40–60 минут. Бесплатно
-              при заказе от 3 000 сом. Забрать самим можно на {MAIN_BRANCH.titleIn}.
+              Доставим по Бишкеку в любое время суток — обычно 40–60 минут. Стоимость
+              доставки флорист назовёт при заказе. Забрать самим можно на {MAIN_BRANCH.titleIn}.
             </p>
           </div>
         </div>

@@ -27,7 +27,6 @@ const REEL = [
 const FACTS = [
   { value: '24/7', label: 'без выходных' },
   { value: '40–60', label: 'минут доставка' },
-  { value: '0 сом', label: 'доставка от 3 000' },
   { value: '501', label: 'роза — макс. заказ' },
 ];
 
