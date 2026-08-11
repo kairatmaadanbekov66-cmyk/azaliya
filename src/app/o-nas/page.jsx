@@ -5,6 +5,7 @@ import Contacts from '../../components/Contacts';
 import Reveal from '../../components/Reveal';
 import {
   BALLOONS_HANDLE,
+  BRANCH_TITLES_AND,
   BRAND_FULL,
   INSTAGRAM_HANDLE,
   MAIN_BRANCH,
@@ -13,11 +14,11 @@ import { clampDescription, openGraph } from '../../lib/seo';
 
 export const metadata = {
   title: 'О нас — цветочный магазин в Бишкеке',
-  description: clampDescription(`${BRAND_FULL} — цветочная мастерская в Бишкеке на ${MAIN_BRANCH.titleIn}. Работаем круглосуточно, собираем букеты вручную, специализируемся на розах и пионах.`),
+  description: clampDescription(`${BRAND_FULL} — цветочная мастерская в Бишкеке, два магазина: на ${BRANCH_TITLES_AND}. Работаем круглосуточно, собираем букеты вручную, специализируемся на розах и пионах.`),
   alternates: { canonical: '/o-nas' },
   openGraph: openGraph({
     title: `О нас · ${BRAND_FULL}`,
-    description: `Цветочная мастерская в Бишкеке на ${MAIN_BRANCH.titleIn}. Круглосуточно, букеты собираем руками.`,
+    description: `Цветочная мастерская в Бишкеке, два магазина: на ${BRANCH_TITLES_AND}. Круглосуточно, букеты собираем руками.`,
     path: '/o-nas',
   }),
 };
@@ -55,7 +56,7 @@ export default function ONasPage() {
       <PageHero
         kicker="О нас"
         title="Цветы, которые собирают руками, а не по шаблону"
-        lead={`${BRAND_FULL} — цветочный магазин в Бишкеке на ${MAIN_BRANCH.titleIn}, в Первомайском районе. Мы вторая точка «Азалии»: первую держит отдельная команда, а этот магазин и этот сайт — наши.`}
+        lead={`${BRAND_FULL} — цветочный магазин в Бишкеке: два адреса, на ${BRANCH_TITLES_AND}. Мы вторая точка «Азалии»: первую держит отдельная команда, а эти магазины и этот сайт — наши.`}
         breadcrumb={[{ label: 'О нас', href: '/o-nas' }]}
       />
 

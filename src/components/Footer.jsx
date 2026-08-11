@@ -4,10 +4,10 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import BrandMark from './BrandMark';
 import {
+  BRANCHES,
   BRAND_FULL,
   INSTAGRAM_HANDLE,
   INSTAGRAM_HREF,
-  MAIN_BRANCH,
   PHONE_DISPLAY,
   PHONE_HREF,
   WHATSAPP_HREF,
@@ -60,9 +60,11 @@ export default function Footer() {
               и возим по городу в любое время суток.
             </p>
             <a className="site-footer-phone" href={PHONE_HREF}>{PHONE_DISPLAY}</a>
-            <p className="site-footer-address">
-              {MAIN_BRANCH.title} · {MAIN_BRANCH.address}
-            </p>
+            {BRANCHES.map((branch) => (
+              <p key={branch.id} className="site-footer-address">
+                {branch.title} · {branch.address}
+              </p>
+            ))}
             <div className="site-footer-socials">
               <a href={WHATSAPP_HREF} target="_blank" rel="noopener noreferrer">WhatsApp</a>
               <a href={INSTAGRAM_HREF} target="_blank" rel="noopener noreferrer">{INSTAGRAM_HANDLE}</a>
@@ -82,7 +84,7 @@ export default function Footer() {
         </div>
 
         <p className="site-footer-note">
-          {BRAND_FULL} — цветы в Бишкеке · {MAIN_BRANCH.title} · работаем 24/7
+          {BRAND_FULL} — цветы в Бишкеке · {BRANCHES.map((b) => b.title).join(' и ')} · работаем 24/7
         </p>
       </footer>
     </div>

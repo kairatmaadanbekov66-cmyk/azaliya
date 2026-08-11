@@ -6,7 +6,7 @@ import PosterVideo from '../../../components/PosterVideo';
 import ProductActions from '../../../components/ProductActions';
 import RelatedProducts from '../../../components/RelatedProducts';
 import { slugFor } from '../../../lib/slug';
-import { BRAND_FULL, CATEGORIES, MAIN_BRANCH, SITE_URL } from '../../../data/content';
+import { BRANCH_TITLES_OR, BRAND_FULL, CATEGORIES, SITE_URL } from '../../../data/content';
 import { getPromo, getPromos } from '../../../lib/catalog';
 import { clampDescription, openGraph } from '../../../lib/seo';
 
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }) {
   if (!promo) return {};
 
   const description = clampDescription(
-    `${promo.body} Доставка по Бишкеку круглосуточно, самовывоз на ${MAIN_BRANCH.titleIn}.`
+    `${promo.body} Доставка по Бишкеку круглосуточно, самовывоз на ${BRANCH_TITLES_OR}.`
   );
 
   return {
@@ -132,7 +132,7 @@ export default async function ProductPage({ params }) {
 
             <p className="card-body" style={{ marginTop: 'var(--half)' }}>
               Доставим по Бишкеку в любое время суток — обычно 40–60 минут. Стоимость
-              доставки флорист назовёт при заказе. Забрать самим можно на {MAIN_BRANCH.titleIn}.
+              доставки флорист назовёт при заказе. Забрать самим можно на {BRANCH_TITLES_OR}.
             </p>
           </div>
         </div>

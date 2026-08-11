@@ -2,8 +2,8 @@ import PageHero from '../../components/PageHero';
 import CategoryShowcase from '../../components/CategoryShowcase';
 import Reveal from '../../components/Reveal';
 import {
+  BRANCH_TITLES_OR,
   BRAND_FULL,
-  MAIN_BRANCH,
   PHONE_DISPLAY,
   PHONE_HREF,
   WHATSAPP_HREF,
@@ -38,7 +38,7 @@ const TIPS = [
   },
   {
     title: 'В последний момент — тоже возьмём',
-    body: `Мы работаем 24/7 и в сам праздник. Если вспомнили ночью или утром 8-го — пишите, соберём из того, что есть, и отправим. Забрать самим можно на ${MAIN_BRANCH.titleIn}.`,
+    body: `Мы работаем 24/7 и в сам праздник. Если вспомнили ночью или утром 8-го — пишите, соберём из того, что есть, и отправим. Забрать самим можно на ${BRANCH_TITLES_OR}.`,
   },
 ];
 

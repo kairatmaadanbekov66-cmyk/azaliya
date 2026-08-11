@@ -770,12 +770,13 @@ body { text-wrap: pretty; }
   border-left: 2px solid var(--color-accent-200);
 }
 
-/* — контакты с одним магазином — */
+/* — контакты с несколькими магазинами — */
 .contacts-layout {
   position: relative; z-index: 1; display: grid;
   grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
   gap: calc(1.5 * var(--leading)); align-items: start; margin-top: var(--leading);
 }
+.branch-cards { display: flex; flex-direction: column; gap: var(--space-4); }
 .branch-card--main { padding: var(--space-6); }
 .branch-card-note { opacity: 0.7; }
 .contacts-layout .phone-block { margin-top: 0; }

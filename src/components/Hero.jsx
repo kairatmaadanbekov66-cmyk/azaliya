@@ -7,8 +7,8 @@ import Image from 'next/image';
 import { MessageCircle } from 'lucide-react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import {
+  BRANCH_TITLES_AND,
   BRAND_FULL,
-  MAIN_BRANCH,
   PHONE_DISPLAY,
   PHONE_HREF,
   WHATSAPP_HREF,
@@ -52,7 +52,7 @@ export default function Hero() {
         <div className="hero-split-inner">
           <p className="hero-label">
             <span>Цветочный магазин в Бишкеке</span>
-            <span>{MAIN_BRANCH.title} — круглосуточно</span>
+            <span>2 магазина — круглосуточно</span>
           </p>
 
           <h1 className="hero-display">
@@ -62,8 +62,8 @@ export default function Hero() {
 
           <p className="hero-sub">
             {BRAND_FULL} — живые букеты, которые собирают руками, а не по шаблону.
-            Магазин на {MAIN_BRANCH.titleIn} работает круглосуточно: приходите хоть
-            среди ночи, курьер поедет тогда же.
+            Наши магазины на {BRANCH_TITLES_AND} работают круглосуточно: приходите
+            хоть среди ночи, курьер поедет тогда же.
           </p>
 
           <div className="hero-actions">

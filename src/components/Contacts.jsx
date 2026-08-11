@@ -1,10 +1,9 @@
 import { Clock4, MapPin, MessageCircle, MoonStar } from 'lucide-react';
 import Reveal from './Reveal';
 import {
+  BRANCHES,
   INSTAGRAM_HANDLE,
   INSTAGRAM_HREF,
-  MAIN_BRANCH,
-  MAP_HREF,
   PHONE_DISPLAY,
   PHONE_HREF,
   WHATSAPP_HREF,
@@ -29,28 +28,34 @@ export default function Contacts() {
         <Reveal as="h2" className="section-title" delay={60}>Одно слово — и мы уже едем</Reveal>
 
         <div className="contacts-layout">
-          <Reveal className="branch-card card branch-card--main">
-            <span className="tag tag-accent">{MAIN_BRANCH.tag}</span>
-            <h3 className="card-title">{MAIN_BRANCH.title}</h3>
-            <p className="row-icon">
-              <MapPin aria-hidden="true" />
-              <span className="card-body">{MAIN_BRANCH.address}</span>
-            </p>
-            <p className="row-icon">
-              <Clock4 aria-hidden="true" />
-              <span className="card-body">{MAIN_BRANCH.hours}</span>
-            </p>
-            <p className="row-icon">
-              <MapPin aria-hidden="true" style={{ visibility: 'hidden' }} />
-              <a className="inline-link" href={MAP_HREF} target="_blank" rel="noopener noreferrer">
-                Посмотреть на карте 2ГИС →
-              </a>
-            </p>
+          <div className="branch-cards">
+            {BRANCHES.map((branch, i) => (
+              <Reveal key={branch.id} className="branch-card card branch-card--main" delay={i * 60}>
+                <span className="tag tag-accent">{branch.tag}</span>
+                <h3 className="card-title">{branch.title}</h3>
+                <p className="row-icon">
+                  <MapPin aria-hidden="true" />
+                  <span className="card-body">{branch.address}</span>
+                </p>
+                <p className="row-icon">
+                  <Clock4 aria-hidden="true" />
+                  <span className="card-body">{branch.hours}</span>
+                </p>
+                {branch.mapHref && (
+                  <p className="row-icon">
+                    <MapPin aria-hidden="true" style={{ visibility: 'hidden' }} />
+                    <a className="inline-link" href={branch.mapHref} target="_blank" rel="noopener noreferrer">
+                      Посмотреть на карте 2ГИС →
+                    </a>
+                  </p>
+                )}
+              </Reveal>
+            ))}
             <p className="card-body branch-card-note">
-              Здесь же можно забрать заказ самовывозом в любое время суток —
+              В обоих магазинах можно забрать заказ самовывозом в любое время суток —
               просто предупредите, к какому часу собрать букет.
             </p>
-          </Reveal>
+          </div>
 
           <Reveal className="phone-block" delay={90}>
             <span className="kicker" style={{ marginBottom: 4 }}>Телефон для заказа</span>

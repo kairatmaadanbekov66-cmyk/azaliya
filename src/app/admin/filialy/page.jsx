@@ -18,7 +18,8 @@ export default async function FilialyPage() {
       <h1 className="section-title" style={{ fontSize: 24, marginBottom: 'var(--half)' }}>Филиалы</h1>
       <p style={{ fontSize: 13.5, opacity: 0.75, maxWidth: '60ch' }}>
         Закрыли точку — снимите галочку «активен», вместо удаления: заявки и выручка за неё
-        останутся в истории. Изменения сразу попадают на сайт (страница «Филиалы и доставка»).
+        останутся в истории. Эти записи используются в учёте смен и выручки — на публичный
+        сайт список магазинов правится отдельно, в коде (src/data/content.js).
       </p>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--half)', marginTop: 'var(--half)' }}>

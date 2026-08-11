@@ -1,7 +1,7 @@
 'use client';
 
 import Reveal from './Reveal';
-import { MAIN_BRANCH, PHONE_DISPLAY, PHONE_HREF, buildWhatsAppOrderHref } from '../data/content';
+import { BRANCH_TITLES_AND, PHONE_DISPLAY, PHONE_HREF, buildWhatsAppOrderHref } from '../data/content';
 import { logLead } from '../lib/logLead';
 
 export default function CloseSection({ presetProduct }) {
@@ -14,7 +14,7 @@ export default function CloseSection({ presetProduct }) {
           <span className="kicker">Финальный шаг</span>
           <h3>Осталось написать нам — букет уже придумываем</h3>
           <p className="sub">
-            Магазин на {MAIN_BRANCH.titleIn} и доставка по Бишкеку в любое время
+            Магазины на {BRANCH_TITLES_AND} и доставка по Бишкеку в любое время
             суток. Напишите в WhatsApp или позвоните — ответим за несколько минут.
           </p>
           {presetProduct && (

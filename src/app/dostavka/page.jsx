@@ -3,8 +3,8 @@ import DeliveryInfo from '../../components/DeliveryInfo';
 import Contacts from '../../components/Contacts';
 import Reveal from '../../components/Reveal';
 import {
+  BRANCH_TITLES_OR,
   BRAND_FULL,
-  MAIN_BRANCH,
   PHONE_DISPLAY,
   PHONE_HREF,
   SITE_URL,
@@ -14,12 +14,11 @@ import { openGraph } from '../../lib/seo';
 
 export const metadata = {
   title: 'Доставка цветов по Бишкеку и оплата',
-  description:
-    'Доставка цветов по Бишкеку круглосуточно: обычно 40–60 минут. Самовывоз на Московской, 163. Оплата наличными, переводом или картой.',
+  description: `Доставка цветов по Бишкеку круглосуточно: обычно 40–60 минут. Самовывоз на ${BRANCH_TITLES_OR}. Оплата наличными, переводом или картой.`,
   alternates: { canonical: '/dostavka' },
   openGraph: openGraph({
     title: `Доставка цветов по Бишкеку 24/7 · ${BRAND_FULL}`,
-    description: 'Возим букеты по Бишкеку в любое время суток. От 40 минут, самовывоз на Московской, 163.',
+    description: `Возим букеты по Бишкеку в любое время суток. От 40 минут, самовывоз на ${BRANCH_TITLES_OR}.`,
     path: '/dostavka',
   }),
 };
@@ -35,7 +34,7 @@ const PAYMENT = [
   },
   {
     title: 'Картой в магазине',
-    body: `Если забираете сами на ${MAIN_BRANCH.titleIn} — можно оплатить картой на месте.`,
+    body: `Если забираете сами на ${BRANCH_TITLES_OR} — можно оплатить картой на месте.`,
   },
   {
     title: 'Предоплата',
@@ -76,7 +75,7 @@ export default function DostavkaPage() {
       <PageHero
         kicker="Доставка и оплата"
         title="Доставка цветов по Бишкеку — круглосуточно"
-        lead={`Мы возим букеты по всему Бишкеку в любое время суток: и в обед, и в три часа ночи. Обычная доставка занимает 40–60 минут от момента, когда вы подтвердили состав букета. Стоимость доставки флорист называет при подтверждении заказа. Забрать заказ самим можно на ${MAIN_BRANCH.titleIn} — тоже круглосуточно.`}
+        lead={`Мы возим букеты по всему Бишкеку в любое время суток: и в обед, и в три часа ночи. Обычная доставка занимает 40–60 минут от момента, когда вы подтвердили состав букета. Стоимость доставки флорист называет при подтверждении заказа. Забрать заказ самим можно на ${BRANCH_TITLES_OR} — тоже круглосуточно.`}
         breadcrumb={[{ label: 'Доставка и оплата', href: '/dostavka' }]}
       >
         <div className="row" style={{ marginTop: 'var(--leading)' }}>

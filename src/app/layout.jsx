@@ -4,51 +4,55 @@ import Footer from '../components/Footer';
 import PageTransition from '../components/PageTransition';
 import { displayFont, bodyFont } from './fonts';
 import {
+  BRANCHES,
   BRAND_FULL,
   INSTAGRAM_HREF,
-  MAIN_BRANCH,
   MAP_HREF,
   PHONE_HREF,
   SITE_URL,
 } from '../data/content';
 
+const OPENING_HOURS = {
+  '@type': 'OpeningHoursSpecification',
+  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+  opens: '00:00',
+  closes: '23:59',
+};
+
+// Один узел Florist на каждый филиал — а не один узел с одним адресом на оба
+// магазина. Координаты и район кладём, только если они есть (у Лермонтова, 30
+// карточки в 2ГИС пока нет — выдумывать geo нельзя, неверная точка отправит
+// клиента не туда).
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'Florist',
-  '@id': `${SITE_URL}/#florist`,
-  name: BRAND_FULL,
-  alternateName: 'Азалия Фловерс Тво',
-  description:
-    'Цветочный магазин в Бишкеке: розы поштучно, пионы, авторские букеты и композиции. Работаем круглосуточно, доставка по городу в любое время суток.',
-  telephone: PHONE_HREF.replace('tel:', ''),
-  url: SITE_URL,
-  image: `${SITE_URL}/opengraph-image`,
-  priceRange: '1500–18000 KGS',
-  currenciesAccepted: 'KGS',
-  paymentAccepted: 'Наличные, банковский перевод, карта',
-  sameAs: [INSTAGRAM_HREF, MAP_HREF],
-  hasMap: MAP_HREF,
-  // Координаты из карточки магазина в 2ГИС. Нужны для локального поиска и карт;
-  // выдумывать их нельзя — неверная точка отправит клиента не туда.
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: MAIN_BRANCH.lat,
-    longitude: MAIN_BRANCH.lng,
-  },
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: MAIN_BRANCH.title,
-    addressLocality: 'Бишкек',
-    addressRegion: MAIN_BRANCH.district,
-    addressCountry: 'KG',
-  },
-  areaServed: { '@type': 'City', name: 'Бишкек' },
-  openingHoursSpecification: {
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-    opens: '00:00',
-    closes: '23:59',
-  },
+  '@graph': BRANCHES.map((branch) => ({
+    '@type': 'Florist',
+    '@id': `${SITE_URL}/#${branch.id}`,
+    name: BRAND_FULL,
+    alternateName: 'Азалия Фловерс Тво',
+    description:
+      'Цветочный магазин в Бишкеке: розы поштучно, пионы, авторские букеты и композиции. Работаем круглосуточно, доставка по городу в любое время суток.',
+    telephone: PHONE_HREF.replace('tel:', ''),
+    url: SITE_URL,
+    image: `${SITE_URL}/opengraph-image`,
+    priceRange: '1500–18000 KGS',
+    currenciesAccepted: 'KGS',
+    paymentAccepted: 'Наличные, банковский перевод, карта',
+    sameAs: [INSTAGRAM_HREF, MAP_HREF],
+    ...(branch.mapHref && { hasMap: branch.mapHref }),
+    ...(branch.lat && branch.lng && {
+      geo: { '@type': 'GeoCoordinates', latitude: branch.lat, longitude: branch.lng },
+    }),
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: branch.title,
+      addressLocality: 'Бишкек',
+      ...(branch.district && { addressRegion: branch.district }),
+      addressCountry: 'KG',
+    },
+    areaServed: { '@type': 'City', name: 'Бишкек' },
+    openingHoursSpecification: OPENING_HOURS,
+  })),
 };
 
 export const metadata = {
